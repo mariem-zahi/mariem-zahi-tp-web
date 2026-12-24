@@ -1,0 +1,60 @@
+header{
+    background-color: rgb(234, 155, 106);
+    color: black;
+    display: grid;
+    grid-template-columns: 70% 30%;
+}
+
+
+img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+#main{
+    display: grid;
+    grid-template-columns: 48% 48%;
+    gap: 2.5%;
+    
+}
+#m{
+    border-style: ridge;
+}
+body{
+    background-color:  #f5f5f0 ;
+}
+#c{
+    border-style: ridge;
+    border-color: aliceblue;
+
+}
+table{
+    display: block;
+
+}
+button{
+    display: absolute;
+    left: 90%;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+#p{
+    color: black;
+}
+#mode{
+    display: grid;
+    grid-template-columns: 90% 10%;
+}
+#b{
+    width: 130px;
+    height: 40px;
+}
+a:hover{
+    color: rgb(234, 223, 106);
+}
+#tab{
+    display: grid;
+    grid-template-columns: 90% 10%;
+}
